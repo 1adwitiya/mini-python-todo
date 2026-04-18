@@ -1,0 +1,6 @@
+[project]
+name = "mini-python-todo"
+version = "0.1.0"
+description = "A tiny command-line todo app."
+readme = "README.md"
+requires-python = ">=3.10"
